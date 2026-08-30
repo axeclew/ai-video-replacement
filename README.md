@@ -42,13 +42,7 @@ python scripts/download_models.py
 python main.py input_video.mp4 reference_person.jpg -o output/replaced.mp4 -m balanced
 ```
 
-**Modes**
 
-| Mode       | Face swap | Body inpainting | Speed   | Realism |
-|-----------|-----------|-----------------|---------|---------|
-| `fast`    | ✅        | ❌              | Fast    | Good face |
-| `balanced`| ✅        | ✅ (20 steps)   | Medium  | High    |
-| `quality` | ✅        | ✅ (30 steps)   | Slower  | Highest |
 
 **Options**
 
