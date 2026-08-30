@@ -11,12 +11,7 @@ Uses a multi-stage pipeline:
 5. **Body replacement** — Stable Diffusion inpainting + OpenPose ControlNet + IP-Adapter keeps body pose while changing appearance
 6. **Audio preservation** — original audio track muxed back via ffmpeg
 
-## Requirements
 
-- Python 3.10+
-- **GPU strongly recommended** for `balanced` / `quality` modes (NVIDIA CUDA or Apple MPS)
-- ffmpeg (for audio muxing): `brew install ffmpeg`
-- ~8 GB disk for models; ~8–12 GB VRAM for full body mode
 
 ## Quick start
 
