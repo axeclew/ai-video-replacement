@@ -1,0 +1,30 @@
+# Core
+numpy>=1.24.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+PyYAML>=6.0
+tqdm>=4.66.0
+scipy>=1.11.0
+
+# Pose & segmentation
+mediapipe>=0.10.9
+rembg>=2.0.50
+
+# Face replacement (InsightFace)
+insightface>=0.7.3
+onnxruntime>=1.16.0
+
+# Diffusion body replacement (GPU recommended)
+torch>=2.1.0
+torchvision>=0.16.0
+diffusers>=0.27.0
+transformers>=4.38.0
+accelerate>=0.27.0
+controlnet-aux>=0.0.7
+safetensors>=0.4.0
+
+# UI
+gradio>=4.20.0
+
+# Optional GPU onnx (install manually if CUDA available):
+# onnxruntime-gpu>=1.16.0
