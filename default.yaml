@@ -1,0 +1,40 @@
+# AI Video Person Replacement — default configuration
+
+device: auto  # auto | cuda | cpu | mps
+
+modes:
+  fast:
+    face_swap: true
+    body_inpaint: false
+    temporal_smooth: true
+  balanced:
+    face_swap: true
+    body_inpaint: true
+    diffusion_steps: 20
+    temporal_smooth: true
+  quality:
+    face_swap: true
+    body_inpaint: true
+    diffusion_steps: 30
+    temporal_smooth: true
+    use_sdxl: false
+
+processing:
+  max_resolution: 1280  # longest edge; 0 = no downscale
+  mask_feather: 15
+  keypoint_smooth_alpha: 0.65  # higher = smoother motion, lower = sharper tracking
+  mask_smooth_alpha: 0.55
+  face_blend_margin: 0.15
+  batch_size: 1
+
+models:
+  insightface_name: buffalo_l
+  inswapper_url: https://huggingface.co/ezioruan/inswapper_128.onnx/resolve/main/inswapper_128.onnx
+  sd_inpaint: runwayml/stable-diffusion-inpainting
+  controlnet_openpose: lllyasviel/control_v11p_sd15_openpose
+  ip_adapter: h94/IP-Adapter
+
+output:
+  codec: mp4v
+  preserve_audio: true
+  fps: null  # null = match source
